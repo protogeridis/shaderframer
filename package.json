@@ -1,0 +1,24 @@
+{
+  "name": "shaderframer",
+  "version": "1.0.0",
+  "description": "Framer plugin for Paper Shaders",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "framer-cli build",
+    "dev": "framer-cli dev"
+  },
+  "dependencies": {
+    "@paper-design/shaders-react": "^0.0.30"
+  },
+  "peerDependencies": {
+    "framer": "^2.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.13",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.0.0"
+  },
+  "license": "MIT"
+}

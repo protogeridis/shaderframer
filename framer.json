@@ -1,0 +1,12 @@
+{
+  "id": "shaderframer",
+  "name": "Shader Framer",
+  "description": "Beautiful animated shaders powered by Paper Shaders",
+  "version": "1.0.0",
+  "components": [
+    {
+      "name": "Shader",
+      "path": "./src/Shader.tsx"
+    }
+  ]
+}
